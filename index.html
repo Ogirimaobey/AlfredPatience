@@ -8,6 +8,7 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Merriweather:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <style>
         :root {
             --primary-blue: #005088;
@@ -34,6 +35,11 @@
         .hero-gradient {
             background: linear-gradient(135deg, #f3f0df 0%, #e5e1cd 100%);
         }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.8);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.3);
+        }
     </style>
 </head>
 <body class="bg-gray-50 text-slate-800">
@@ -48,7 +54,7 @@
                 <a href="#impact" class="nav-link">Impact</a>
                 <a href="#contact" class="nav-link">Contact</a>
             </div>
-            <a href="#contact" class="bg-blue text-white px-6 py-2 rounded-full font-semibold hover:bg-opacity-90 transition">Book Consultation</a>
+            <a href="https://wa.me/2349160426448" target="_blank" class="bg-blue text-white px-6 py-2 rounded-full font-semibold hover:bg-opacity-90 transition">Book Consultation</a>
         </div>
     </nav>
 
@@ -56,135 +62,105 @@
     <section class="hero-gradient pt-32 pb-20 px-6">
         <div class="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 items-center">
             <div>
-                <span class="text-emerald font-bold tracking-widest uppercase text-sm">Clinical Architect & Educator</span>
+                <span class="text-emerald font-bold tracking-widest uppercase text-sm">13 Years of Clinical Excellence</span>
                 <h1 class="text-5xl md:text-7xl text-blue font-bold leading-tight mt-4">Building the Future of Care with <span class="italic text-emerald">Wisdom.</span></h1>
-                <p class="text-xl text-slate-600 mt-6 leading-relaxed">Patience Alfred is a Clinical Administrator, Educator, and the Founder of Phronesis Care Hub. With over a decade of experience, she builds clinical structures that bridge the gap between medical precision and human compassion.</p>
-                <div class="mt-10 flex space-x-4">
-                    <a href="#impact" class="bg-blue text-white px-8 py-4 rounded-xl shadow-lg hover:-translate-y-1 transition duration-300">View My Impact</a>
-                    <a href="#about" class="bg-white border border-slate-200 text-blue px-8 py-4 rounded-xl shadow-sm hover:bg-gray-50 transition">My Story</a>
+                <p class="text-xl text-slate-600 mt-6 leading-relaxed">Patience Alfred is a Clinical Administrator, Educator, and Founder. I build clinical structures that bridge medical precision and human compassion.</p>
+                <div class="mt-10 flex flex-col sm:flex-row space-y-4 sm:space-y-0 sm:space-x-4">
+                    <a href="https://wa.me/2349160426448" target="_blank" class="bg-blue text-white text-center px-8 py-4 rounded-xl shadow-lg hover:-translate-y-1 transition duration-300">Chat on WhatsApp</a>
+                    <a href="#impact" class="bg-white border border-slate-200 text-blue text-center px-8 py-4 rounded-xl shadow-sm hover:bg-gray-50 transition">View Training Portfolio</a>
                 </div>
             </div>
             <div class="relative">
-                <div class="aspect-[4/5] bg-slate-300 rounded-2xl overflow-hidden shadow-2xl relative z-10">
-                    <!-- Photo Placeholder -->
-                    <div class="absolute inset-0 flex items-center justify-center text-blue font-bold opacity-50 text-center p-10">
-                        [Headshot of Patience Alfred to be uploaded here]
-                    </div>
-                    <img id="headshot" class="w-full h-full object-cover hidden" src="" alt="Patience Alfred">
+                <div class="aspect-[4/5] bg-slate-100 rounded-2xl overflow-hidden shadow-2xl relative z-10 border-4 border-white">
+                    <!-- Updated Hero Image -->
+                    <img class="w-full h-full object-cover" src="WhatsApp Image 2026-04-17 at 20.41.10.jpeg" alt="Patience Alfred Portrait">
                 </div>
                 <div class="absolute -bottom-6 -right-6 bg-emerald text-white p-6 rounded-2xl shadow-xl z-20 hidden md:block">
                     <p class="text-3xl font-bold">500+</p>
-                    <p class="text-sm font-medium opacity-90 uppercase tracking-tighter">Students Trained</p>
+                    <p class="text-sm font-medium opacity-90 uppercase tracking-tighter">Students Raised</p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Professional Experience Banner -->
-    <section class="py-12 bg-white border-y border-slate-100">
-        <div class="max-w-7xl mx-auto px-6 flex flex-wrap justify-center gap-12 opacity-50 grayscale hover:grayscale-0 transition duration-500">
-            <span class="text-2xl font-bold text-blue">AccentCare</span>
-            <span class="text-2xl font-bold text-blue">Zoe Medical</span>
-            <span class="text-2xl font-bold text-blue">Phronesis Care Hub</span>
-            <span class="text-2xl font-bold text-blue">Clinical Excellence</span>
+    <section class="py-12 bg-white border-y border-slate-100 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-6 flex flex-wrap justify-center gap-8 md:gap-16 opacity-60 grayscale hover:grayscale-0 transition duration-500 font-bold text-blue text-xl">
+            <span>Zoe Medical</span>
+            <span>Accentcare Health</span>
+            <span>Phronesis Care Hub</span>
+            <span>13 Years Experience</span>
         </div>
     </section>
 
     <!-- Bio Section -->
     <section id="about" class="py-24 px-6 bg-white">
         <div class="max-w-4xl mx-auto text-center">
-            <h2 class="text-4xl text-blue font-bold mb-8">The Philosophy of "Phronesis"</h2>
+            <h2 class="text-4xl text-blue font-bold mb-8 italic">"Healthcare is built on structure and empathy."</h2>
             <p class="text-lg text-slate-600 leading-relaxed mb-6">
-                My career is built on the concept of <span class="font-bold text-blue">Practical Wisdom</span>. After years of managing clinical cases and building structures for institutions like Zoe Medical and Accentcare, I realized that healthcare excellence isn't just about equipment—it's about the people and the systems that empower them.
+                My career is built on the philosophy of <span class="font-bold text-blue">Phronesis (Practical Wisdom)</span>. Having built the clinical structures for Zoe Medical and managed case pathways for Accentcare, I understand what it takes to run a world-class care facility.
             </p>
             <p class="text-lg text-slate-600 leading-relaxed">
-                As a Clinical Case Manager and Business Development leader, I've spent my life translating complex medical needs into actionable care plans. Today, I use that same expertise to train the next generation of caregivers and lead Phronesis Care Hub into a new era of home health services.
+                I don't just manage healthcare; I design it. From Victoria Island to the wider Lagos community, my focus remains on developing the people and systems that protect the most vulnerable.
             </p>
+        </div>
+    </section>
+
+    <!-- Training Gallery Section (Impact) -->
+    <section id="impact" class="py-24 px-6 bg-cream">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl text-blue font-bold">Empowering the Workforce</h2>
+                <div class="w-20 h-1 bg-emerald mx-auto mt-4"></div>
+                <p class="mt-6 text-slate-600 max-w-2xl mx-auto">I have personally trained over 500 students as Nurse Assistants and Home Health Aides, filling critical gaps in Nigeria's healthcare sector.</p>
+            </div>
+            
+            <!-- Training Image Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="aspect-video rounded-xl overflow-hidden shadow-md">
+                    <img src="WhatsApp Image 2026-04-17 at 20.41.17.jpeg" alt="Training Session" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="aspect-video rounded-xl overflow-hidden shadow-md">
+                    <img src="WhatsApp Image 2026-04-17 at 20.41.18.jpeg" alt="Students in Classroom" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="aspect-video rounded-xl overflow-hidden shadow-md">
+                    <img src="WhatsApp Image 2026-04-17 at 20.41.19.jpeg" alt="Practical Demonstration" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="aspect-video rounded-xl overflow-hidden shadow-md">
+                    <img src="WhatsApp Image 2026-04-17 at 20.41.19 (1).jpeg" alt="Healthcare Community" class="w-full h-full object-cover hover:scale-105 transition duration-500">
+                </div>
+                <div class="aspect-video rounded-xl overflow-hidden shadow-md md:col-span-2 lg:col-span-2 relative group">
+                    <img src="WhatsApp Image 2026-04-17 at 20.41.15.jpeg" alt="Patience Alfred Clinical Oversight" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                    <div class="absolute inset-0 bg-blue/40 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        <span class="text-white font-bold text-xl uppercase tracking-widest">Clinical Excellence</span>
+                    </div>
+                </div>
+            </div>
         </div>
     </section>
 
     <!-- Core Pillars -->
-    <section id="expertise" class="py-24 px-6 bg-cream">
+    <section id="expertise" class="py-24 px-6 bg-white">
         <div class="max-w-7xl mx-auto">
-            <div class="text-center mb-16">
-                <h2 class="text-4xl text-blue font-bold">Core Competencies</h2>
-                <div class="w-20 h-1 bg-emerald mx-auto mt-4"></div>
-            </div>
             <div class="grid md:grid-cols-3 gap-8">
                 <!-- Pillar 1 -->
-                <div class="bg-white p-10 rounded-2xl shadow-sm border-t-4 border-blue">
+                <div class="bg-slate-50 p-10 rounded-2xl border-b-4 border-blue">
                     <div class="text-blue text-4xl mb-6"><i class="fas fa-building"></i></div>
                     <h3 class="text-2xl font-bold text-blue mb-4">Structural Building</h3>
-                    <p class="text-slate-600">Successfully built and managed operational structures for Zoe Medical Services and Accentcare, establishing clinical frameworks that ensure scalable, high-quality care.</p>
+                    <p class="text-slate-600">Built operational systems for Zoe Medical and Accentcare from the ground up, ensuring 100% compliance and scalability.</p>
                 </div>
                 <!-- Pillar 2 -->
-                <div class="bg-white p-10 rounded-2xl shadow-sm border-t-4 border-emerald">
+                <div class="bg-slate-50 p-10 rounded-2xl border-b-4 border-emerald">
                     <div class="text-emerald text-4xl mb-6"><i class="fas fa-user-graduate"></i></div>
-                    <h3 class="text-2xl font-bold text-blue mb-4">Workforce Development</h3>
-                    <p class="text-slate-600">Trained 500+ professionals in Caregiving, Nurse Assisting, and Home Health Aid, directly addressing the nursing labor gap in Nigeria.</p>
+                    <h3 class="text-2xl font-bold text-blue mb-4">Workforce Dev.</h3>
+                    <p class="text-slate-600">Leading the educational charge by mentoring 500+ caregivers to meet global nursing standards in the local market.</p>
                 </div>
                 <!-- Pillar 3 -->
-                <div class="bg-white p-10 rounded-2xl shadow-sm border-t-4 border-blue">
-                    <div class="text-blue text-4xl mb-6"><i class="fas fa-stethoscope"></i></div>
-                    <h3 class="text-2xl font-bold text-blue mb-4">Clinical Case Management</h3>
-                    <p class="text-slate-600">Proven track record (2022-2024) in overseeing complex clinical cases, ensuring patient safety, compliance, and holistic recovery at home.</p>
+                <div class="bg-slate-50 p-10 rounded-2xl border-b-4 border-blue">
+                    <div class="text-blue text-4xl mb-6"><i class="fas fa-clipboard-list"></i></div>
+                    <h3 class="text-2xl font-bold text-blue mb-4">Case Management</h3>
+                    <p class="text-slate-600">Overseeing complex clinical pathways (2022-2024), reducing readmission rates and improving patient dignity.</p>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Timeline/Experience -->
-    <section id="impact" class="py-24 px-6 bg-white">
-        <div class="max-w-5xl mx-auto">
-            <h2 class="text-4xl text-blue font-bold mb-16 text-center">My Professional Journey</h2>
-            
-            <div class="space-y-12 relative before:absolute before:inset-0 before:ml-5 before:-translate-x-px md:before:mx-auto md:before:translate-x-0 before:h-full before:w-0.5 before:bg-gradient-to-b before:from-transparent before:via-slate-300 before:to-transparent">
-                
-                <!-- Experience Item -->
-                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
-                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-blue text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
-                        <i class="fas fa-briefcase text-sm"></i>
-                    </div>
-                    <div class="w-[calc(100%-4rem)] md:w-[45%] bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
-                        <div class="flex items-center justify-between space-x-2 mb-1">
-                            <div class="font-bold text-blue">Clinical Case Manager</div>
-                            <time class="font-bold text-emerald italic">2022 – 2024</time>
-                        </div>
-                        <div class="text-slate-500 font-medium mb-2">Accentcare Home Health Services</div>
-                        <p class="text-slate-600">Managed complex clinical workflows and patient care standards across the organization.</p>
-                    </div>
-                </div>
-
-                <!-- Experience Item -->
-                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
-                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-blue text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
-                        <i class="fas fa-chart-line text-sm"></i>
-                    </div>
-                    <div class="w-[calc(100%-4rem)] md:w-[45%] bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
-                        <div class="flex items-center justify-between space-x-2 mb-1">
-                            <div class="font-bold text-blue">Business Development Officer</div>
-                            <time class="font-bold text-emerald italic">2021 – 2022</time>
-                        </div>
-                        <div class="text-slate-500 font-medium mb-2">Accentcare Home Health Services</div>
-                        <p class="text-slate-600">Spearheaded market entry strategies and clinical partnership development.</p>
-                    </div>
-                </div>
-
-                <!-- Experience Item -->
-                <div class="relative flex items-center justify-between md:justify-normal md:odd:flex-row-reverse group">
-                    <div class="flex items-center justify-center w-10 h-10 rounded-full border border-white bg-blue text-white shadow shrink-0 md:order-1 md:group-odd:-translate-x-1/2 md:group-even:translate-x-1/2">
-                        <i class="fas fa-tools text-sm"></i>
-                    </div>
-                    <div class="w-[calc(100%-4rem)] md:w-[45%] bg-white p-6 rounded-xl border border-slate-100 shadow-sm">
-                        <div class="flex items-center justify-between space-x-2 mb-1">
-                            <div class="font-bold text-blue">Systems Builder</div>
-                            <time class="font-bold text-emerald italic">Pre-2021</time>
-                        </div>
-                        <div class="text-slate-500 font-medium mb-2">Zoe Medical Services</div>
-                        <p class="text-slate-600">Founded and scaled the operational healthcare structures for Zoe Medical.</p>
-                    </div>
-                </div>
-
             </div>
         </div>
     </section>
@@ -192,30 +168,28 @@
     <!-- Consultation CTA -->
     <section id="contact" class="py-24 px-6 bg-blue text-white text-center">
         <div class="max-w-4xl mx-auto">
-            <h2 class="text-4xl font-bold mb-6">Let's Build Better Care Together.</h2>
-            <p class="text-xl opacity-80 mb-10">Whether you are looking to train your healthcare workforce or need strategic consulting for your clinical institution, I am here to help.</p>
+            <h2 class="text-4xl font-bold mb-6 italic">"Let's Build Better Care Together."</h2>
+            <p class="text-xl opacity-80 mb-10">Connect with me for clinical consulting, caregiver training programs, or home healthcare partnerships.</p>
             <div class="flex flex-col md:flex-row justify-center gap-4">
-                <a href="mailto:info@phronesiscarehub.com" class="bg-emerald text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-opacity-90 transition">Email Me Directly</a>
+                <a href="https://wa.me/2349160426448" target="_blank" class="bg-emerald text-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-opacity-90 transition">Message me on WhatsApp</a>
                 <a href="https://linkedin.com/in/patience-alfred-511b99b1" target="_blank" class="bg-transparent border border-white px-10 py-4 rounded-xl font-bold text-lg hover:bg-white hover:text-blue transition">Connect on LinkedIn</a>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="py-12 bg-gray-900 text-slate-400 text-center border-t border-slate-800">
+    <footer class="py-12 bg-gray-900 text-slate-400 text-center">
         <div class="max-w-7xl mx-auto px-6">
-            <p class="text-lg font-bold text-white mb-2">Patience Alfred</p>
-            <p class="mb-6">Founder, Phronesis Care Hub | Victoria Island, Lagos</p>
+            <p class="text-xl font-bold text-white mb-2">Patience Alfred</p>
+            <p class="mb-6">Founder, Phronesis Care Hub | Clinical Strategist</p>
             <div class="flex justify-center space-x-6 text-xl mb-8">
-                <a href="#" class="hover:text-emerald"><i class="fab fa-linkedin"></i></a>
+                <a href="https://linkedin.com/in/patience-alfred-511b99b1" target="_blank" class="hover:text-emerald"><i class="fab fa-linkedin"></i></a>
                 <a href="#" class="hover:text-emerald"><i class="fab fa-instagram"></i></a>
-                <a href="#" class="hover:text-emerald"><i class="fab fa-facebook"></i></a>
+                <a href="https://wa.me/2349160426448" class="hover:text-emerald"><i class="fab fa-whatsapp"></i></a>
             </div>
             <p class="text-sm opacity-50">&copy; 2024 Patience Alfred. All Rights Reserved. Strategic Digital Partner: Fund Bridge Consultation Ltd.</p>
         </div>
     </footer>
 
-    <!-- Scripts for FontAwesome -->
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js"></script>
 </body>
 </html>
